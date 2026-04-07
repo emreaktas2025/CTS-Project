@@ -1,0 +1,47 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+.env
+.venv/
+venv/
+
+# Data & models (too large for GitHub)
+data/
+models/
+
+# Generated outputs (per module)
+**/output/
+**/outputs/
+**/output_*/
+
+# Archives
+*.zip
+
+# Large binary formats
+*.pt
+*.pth
+*.ckpt
+*.bin
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.pkl
+*.exe
+
+# Logs
+*.log
+
+# IDE
+.idea/
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
